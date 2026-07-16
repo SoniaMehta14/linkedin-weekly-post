@@ -1,0 +1,23 @@
+{
+  "skill_name": "linkedin-weekly-post",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Time for my weekly LinkedIn post. Topic: OpenAI just shipped a new 'agent memory' API this week that lets agents persist state across sessions server-side instead of the app managing it. I want to hit recruiters/execs again. My proof point: on the clinical AI platform I run, we tried server-managed memory for our triage agent and had to roll it back after a week because we couldn't get per-tenant audit visibility into what the agent \"remembered\" -- which is a hard requirement in healthcare. We rebuilt it as an explicit, versioned memory table in our own Postgres instead, which took an extra 2 weeks but now every memory write is attributable to a specific decision and reviewable by our compliance team.",
+      "expected_output": "A LinkedIn post following the established structure (dated hook, turn, steelman/pivot, personal stakes, numbered breakdown, metric-or-honest-result line, sharp quotable line, open question close, 3-5 hashtags with a healthcare/niche tag) built around the OpenAI memory API hook and the rollback story as the proof point -- plus a companion SVG diagram (e.g. contrasting server-managed vs. versioned/auditable memory) saved to a file and shown as an Artifact.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "write my linkedin post this week -- saw that a bunch of the big agent frameworks (LangGraph, CrewAI) are adding built-in 'human-in-the-loop' checkpoints as a first-class feature now, not just a bolt-on. no specific metric from my own work this week, just want to riff on why this matters",
+      "expected_output": "A post built around the human-in-the-loop framework news, honestly noting there's no hard metric this week rather than fabricating one -- structure still follows the reference style (hook, steelman, numbered breakdown of practice, sharp line, open question, hashtags) and a companion diagram, without inventing a specific number to fill the metric slot.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "hey it's been a week, can you help me put together my linkedin post",
+      "expected_output": "The skill should NOT invent a topic, news hook, or metric. It should ask the user what this week's hook/news item is and whether they have a real proof point from their work, before drafting anything.",
+      "files": []
+    }
+  ]
+}
